@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import "../../styles/Login.css";
 const BASE_API_URL = import.meta.env.VITE_API_URL;
 
-const Signup = () => {
+const RecruiterSignUp = () => {
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -265,4 +265,4 @@ const Signup = () => {
   );
 };
 
-export default Signup;
+export default RecruiterSignUp;
